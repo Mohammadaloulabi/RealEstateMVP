@@ -18,6 +18,21 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'magnifyingglass': 'search',
+  'plus.circle': 'add-circle-outline',
+  'map': 'map',
+  'building.2.fill': 'apartment',
+  'leaf.fill': 'grass',
+  'tree.fill': 'park',
+  'stairs': 'stairs',
+  'bed.double.fill': 'bed',
+  'shower.fill': 'shower',
+  'location.fill': 'location-on',
+  'xmark': 'close',
+  'xmark.circle.fill': 'cancel',
+  'checkmark.circle.fill': 'check-circle',
+  'photo': 'photo',
+  'camera.fill': 'camera-alt',
 } as IconMapping;
 
 /**
